@@ -189,7 +189,7 @@ func (s *Store) Transfer(transferID, fromStore, toStore, sku string, qty Quantit
 			UpdatedAt: time.Now(),
 		}
 	} else {
-		to.Available -= qty
+		to.Available += qty
 		to.UpdatedAt = time.Now()
 	}
 	return nil
